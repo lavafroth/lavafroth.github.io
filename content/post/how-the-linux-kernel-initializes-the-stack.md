@@ -43,8 +43,8 @@ Finally there's the argument count, `argc` in blue. This is the number of comman
 This is where the stack pointer `rsp` rests when the program is *just* started. If we write raw assembly to read a whole machine word from the memory address `[rsp]`, we get
 back the argument count.
 
-As the program invokes more helpers and function calls, the stack generally grows to the left with the stack pointer taking on smaller and smaller values.
+As the program uses more variables and calls function, the stack generally grows to the left with the stack pointer taking on smaller and smaller values.
 
-Once functions are finished, the "grown" space is popped off and the `rsp` points to larger value.
+Once functions are finished, the "grown" space is popped off and the `rsp` again points to a larger value.
 
 Hope you found this useful.
