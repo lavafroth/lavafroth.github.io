@@ -2,6 +2,10 @@
 title: "A Spongebob Shader"
 date: 2026-11-21T08:05:29+05:30
 draft: false
+tags:
+- Trigonometry
+- Shaders
+- WebGL
 ---
 
 I have been meaning to write about this for months now but it feels too trivial and I put it off.
